@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>%WEB_TITLE%</title>
+    <!-- react-native-web recommended style reset -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!-- Desktop viewport: centre the app at mobile width; full-width on real mobile browsers -->
+    <style id="meridian-web-layout">
+      @media (min-width: 480px) {
+        body {
+          background-color: #1A1510;
+          display: flex;
+          justify-content: center;
+          align-items: stretch;
+        }
+        #root {
+          flex: none !important;
+          width: 430px;
+          max-width: 430px;
+          height: 100%;
+          overflow: hidden;
+          box-shadow: 0 0 80px rgba(0, 0, 0, 0.55);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,17 +1,23 @@
 {
   "expo": {
-    "name": "meridian-mobile",
+    "name": "MERIDIAN",
     "slug": "meridian-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "meridian",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.meridian.mobile",
+      "infoPlist": {
+        "NSUserNotificationUsageDescription": "MERIDIAN sends journey reminders, document availability notices, and concierge updates."
+      }
     },
     "android": {
+      "package": "com.meridian.mobile",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#F3EDE2",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +26,21 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-dev-client",
+      "expo-system-ui",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#A8895C",
+          "defaultChannel": "meridian-updates"
+        }
+      ],
+      "expo-font",
+      "expo-status-bar"
+    ]
   }
 }
